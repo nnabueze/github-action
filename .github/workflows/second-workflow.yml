@@ -1,0 +1,8 @@
+name: secondCI
+on: workflow_dispatch
+jobs:
+  display:
+    runs-on: ubuntu-20.04
+    steps:
+      - name: print meta-data
+        run: echo "${{ toJson(github) }}"
