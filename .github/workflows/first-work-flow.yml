@@ -1,0 +1,12 @@
+name: CI
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print screen
+        run: echo "hello world"
+
+      - name: print close screen
+        run: echo "bye see you later"
+    
